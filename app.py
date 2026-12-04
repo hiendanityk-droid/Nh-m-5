@@ -14,18 +14,18 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
+TEN_CONG_TY = "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội (HABECO)"
+TEN_BOT = "HABECO AI"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Dạ chào quý khách, mình là HABECO AI, trợ lý AI chăm sóc khách hàng của Công ty Cổ phần Bia – Rượu – Nước giải khát Hà Nội (HABECO). Mình giải đáp thắc mắc về các chính sách đặt hàng, thanh toán, vận chuyển, đổi trả – hoàn tiền và bảo vệ thông tin cá nhân."
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+    "iện có những hình thức thanh toán nào",
+    " Thời gian và phí giao hàng được tính như thế nào?",
+    "Tôi có thể đổi trả sản phẩm trong những trường hợp nào? ",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "1900 0000"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+HOTLINE = "024.8888.1890"
+MAU_CHU_DAO = "#C4A53D, #25724B"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
