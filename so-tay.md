@@ -2,26 +2,26 @@ HABECO – SỔ TAY CHÍNH SÁCH KHÁCH HÀNG
 (Tài liệu nền cho Trợ lý AI Chăm sóc khách hàng –  website bán hàng trực tuyến biahanoi.muabianhanh.com)
 1. Giới thiệu sổ tay
 Sổ tay này là nguồn thông tin chính thức duy nhất tổng hợp các chính sách bán hàng trực tuyến của Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội (HABECO) trên website bán hàng trực tuyến biahanoi.muabianhanh.com, bao gồm: điều kiện đặt hàng, thanh toán, vận chuyển và giao nhận, đổi trả và hoàn tiền, bảo vệ thông tin cá nhân khách hàng.
-Sổ tay được biên soạn cho hai đối tượng đọc cùng lúc: khách hàng và Trợ lý AI chăm sóc khách hàng (thuộc Luồng B – Dự án giữa kỳ IFI3006). Trợ lý AI chỉ được phép trả lời dựa trên thông tin ghi trong sổ tay này và phải dẫn chiếu rõ số mục. Do đó, mỗi quy định chỉ được trình bày tại một vị trí duy nhất, nêu rõ con số, đơn vị và điều kiện trong cùng một câu.
+Sổ tay được biên soạn cho hai đối tượng đọc cùng lúc: khách hàng và Trợ lý AI chăm sóc khách hàng (thuộc Luồng B – Dự án giữa kỳ IFI3006). Trợ lý AI chỉ được phép trả lời dựa trên thông tin ghi trong sổ tay này và phải dẫn chiếu rõ số mục.
 Mục	Chi tiết
 Phiên bản	1.0 (Biên soạn cho Luồng B – Học phần IFI3006)
 Ngày lập tài liệu	27/11/2026 (Nhóm cập nhật ngày hiệu lực nội bộ nếu có chỉnh sửa)
-Phạm vi áp dụng	Mọi giao dịch và hoạt động truy cập tại website bán hàng trực tuyếnbiahanoi.muabianhanh.com
+Phạm vi áp dụng	Mọi giao dịch và hoạt động truy cập tại website bán hàng trực tuyến biahanoi.muabianhanh.com
 Đơn vị tiền tệ	Đồng Việt Nam (đ)
 Đơn vị chủ quản	Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội (HABECO)
 Đơn vị được ủy quyền vận hành	Công ty Cổ phần Truyền Thông Song Trang (ST Communications) – theo Giấy ủy quyền số 09/GUQ-HABECO ngày 06/01/2022
 Kênh liên hệ phụ trách	Điện thoại: 024.8888.1890 | Email: biahanoi.ecom@gmail.com
 Chu kỳ rà soát tài liệu	Định kỳ 6 tháng một lần hoặc ngay khi HABECO điều chỉnh chính sách công bố trên website
-Lưu ý về phạm vi thông tin: Sổ tay này chỉ chứa các chính sách đã được công bố của HABECO cho website biahanoi.muabianhanh.com. Các nội dung không có trong sổ tay (như bảng giá sản phẩm, tình trạng tồn kho, chương trình khuyến mãi cụ thể, chính sách hủy đơn hàng, hoặc tra cứu một đơn hàng cụ thể) nằm ngoài phạm vi trả lời của Trợ lý AI và phải chuyển tiếp cho nhân viên phụ trách (xem Mục 6.3).
+Lưu ý về phạm vi thông tin: Sổ tay này chỉ chứa các chính sách đã được công bố của HABECO cho website biahanoi.muabianhanh.com. Các nội dung không có trong sổ tay (như bảng giá sản phẩm, tình trạng tồn kho, chương trình khuyến mãi cụ thể, chính sách hủy đơn hàng, hoặc tra cứu một đơn hàng cụ thể) nằm ngoài phạm vi trả lời của Trợ lý HABECO AI và phải chuyển tiếp cho nhân viên phụ trách (xem Mục 6.3).
 2. Điều kiện đặt hàng và Chính sách thanh toán
-Để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua bia, website biahanoi.muabianhanh.com yêu cầu khách hàng cung cấp đầy đủ thông tin cá nhân bắt buộc khi đặt hàng và chỉ áp dụng hai hình thức thanh toán là chuyển khoản ngân hàng hoặc VNPay.
+Website biahanoi.muabianhanh.com áp dụng quy định về độ tuổi từ đủ 18 tuổi trở lên khi mua bia và quy định cụ thể các phương thức thanh toán được chấp nhận để đảm bảo an toàn giao dịch.
 2.1 Điều kiện về độ tuổi và thông tin bắt buộc khi đặt hàng
 Dịch vụ mua bia trên biahanoi.muabianhanh.com không dành cho người chưa đủ 18 tuổi.
 Khi đặt hàng trên website, khách hàng bắt buộc phải cung cấp đầy đủ 5 thông tin gồm: họ tên, ngày tháng năm sinh, địa chỉ cư trú, số điện thoại và email để xác minh điều kiện độ tuổi (từ đủ 18 tuổi trở lên) và phục vụ việc liên hệ giao hàng.
 Khi đặt hàng trên website, khách hàng được mặc định là đã đọc, hiểu và đồng ý với Chính sách thanh toán cũng như Chính sách bảo vệ thông tin cá nhân. Các thông tin chi tiết trong chính sách thanh toán có thể được điều chỉnh để phù hợp với pháp luật về thương mại điện tử và quy định của HABECO.
 2.2 Phương thức thanh toán áp dụng
 Phương thức thanh toán	Trạng thái áp dụng	Ghi chú
-Chuyển khoản ngân hàng	Áp dụng	Nhân viên tư vấn gọi điện xác nhận đơn và hướng dẫn thanh toán trước khi hoàn tất đơn hàng
+Chuyển khoản ngân hàng	Áp dụng	Thực hiện theo quy trình xác nhận đơn và chuyển khoản tại Mục 2.3
 VNPay	Áp dụng	Thanh toán trực tuyến qua cổng VNPay
 Thanh toán khi nhận hàng (COD) / Tiền mặt	Không áp dụng	Website chỉ áp dụng chuyển khoản hoặc VNPay nhằm ngăn ngừa người chưa đủ 18 tuổi mua bia
 2.3 Quy trình và thông tin chuyển khoản ngân hàng
@@ -35,23 +35,21 @@ Số tài khoản	19024111933011
 Ngân hàng	Techcombank – Chi nhánh Đông Đô, Hà Nội
 Nội dung thanh toán	SĐT + Mã đơn hàng
 3. Chính sách vận chuyển và giao nhận
-HABECO và đơn vị được ủy quyền xử lý đơn hàng từ 9h00 đến 18h00, giao hàng từ 10h00 đến 21h00 hằng ngày (trừ các ngày lễ, tết), với mức hỗ trợ phí vận chuyển đồng giá 20.000 đ cho tất cả các đơn hàng.
 3.1 Thời gian xử lý đơn hàng và khung giờ giao hàng
 Hoạt động	Khung giờ áp dụng	Ngoại lệ
-Xử lý đơn hàng	9h00 – 18h00 hằng ngày	Trừ các ngày lễ, tết
-Giao hàng	10h00 – 21h00 hằng ngày	Trừ các ngày lễ, tết
+Xử lý đơn hàng	9:00 – 18:00 hằng ngày	Trừ các ngày lễ, tết
+Giao hàng	10:00 – 21:00 hằng ngày	Trừ các ngày lễ, tết
 3.2 Thời gian giao hàng dự kiến theo khu vực
 Khu vực nhận hàng	Thời gian giao hàng dự kiến
 Nội thành Hà Nội và TP. Hồ Chí Minh	Trong vòng 24 giờ
 Ngoại thành Hà Nội và TP. Hồ Chí Minh	Trong vòng 48 giờ
-Các tỉnh, thành phố khác	Từ 03 – 08 ngày làm việc (trừ các ngày nghỉ lễ, tết theo quy định của Pháp luật). Thời gian giao hàng thực tế sẽ được nhân viên thông báo Quý khách khi xác nhận đơn hàng.
+Các tỉnh, thành phố khác	Từ 03 đến 08 ngày làm việc (trừ các ngày nghỉ lễ, tết theo quy định của Pháp luật). Thời gian giao hàng thực tế sẽ được nhân viên thông báo Quý khách khi xác nhận đơn hàng.
 3.3 Chi phí vận chuyển
 HABECO hỗ trợ chi phí vận chuyển đồng giá 20.000 đ cho tất cả các đơn hàng, được khấu trừ vào phí vận chuyển thực tế.
 Chi phí vận chuyển thực tế của từng đơn hàng tùy thuộc vào khối lượng hàng và địa chỉ nhận hàng cụ thể.
 4. Chính sách đổi trả và hoàn tiền
-Khách hàng được yêu cầu đổi trả khi sản phẩm bị lỗi, sai đơn, mất niêm phong, hư hỏng do vận chuyển hoặc quá hạn sử dụng, với điều kiện thông báo trong vòng 3 ngày kể từ ngày sản phẩm được giao. Hàng hóa đủ điều kiện sẽ được thu hồi miễn phí, thời gian xử lý đổi trả tối đa 3 ngày làm việc và thời gian hoàn tiền từ 5 đến 7 ngày làm việc.
 4.1 Lý do chấp nhận đổi trả và thời hạn thông báo
-Sản phẩm mua tại biahanoi.muabianhanh.com được chấp nhận đổi trả khi thuộc một trong ba nhóm lý do sau và khách hàng thông báo tới HABECO hoặc đơn vị được ủy quyền trong vòng 3 ngày kể từ ngày sản phẩm được giao:
+Sản phẩm mua tại biahanoi.muabianhanh.com được chấp nhận đổi trả khi thuộc một trong ba nhóm lý do sau và khách hàng thông báo tới HABECO hoặc đơn vị được ủy quyền trong vòng 3 ngày kể từ ngày nhận hàng:
 Sai lệch hoặc mất niêm phong: Sản phẩm bị mất niêm phong, bị giao sai về số lượng, thông tin hoặc mẫu mã so với đơn đặt hàng.
 Hư hỏng do sản xuất hoặc vận chuyển: Sản phẩm bị hỏng do lỗi của nhà sản xuất (hư hỏng về chất lượng, khác biệt so với tiêu chuẩn chất lượng đã công bố của nhà sản xuất) hoặc lỗi trong quá trình vận chuyển (bị biến dạng, trầy xước, vấy bẩn, nứt vỡ…).
 Chất lượng không đảm bảo: Sản phẩm bị quá hạn sử dụng hoặc kém chất lượng.
@@ -73,7 +71,7 @@ Thời gian hoàn tiền: Từ 5 đến 7 ngày làm việc.
 5. Chính sách bảo vệ thông tin cá nhân khách hàng
 HABECO và đơn vị được ủy quyền chỉ thu thập những thông tin cần thiết liên quan đến giao dịch mua bán và xác minh độ tuổi từ đủ 18 trở lên; cam kết bảo mật tuyệt đối dữ liệu khách hàng và phản hồi khiếu nại về việc sử dụng sai mục đích thông tin cá nhân trong vòng 48 giờ làm việc.
 5.1 Dữ liệu thu thập, mục đích và phạm vi sử dụng
-Khách hàng có thể truy cập và duyệt website biahanoi.muabianhanh.com ở trạng thái ẩn danh mà không cần cung cấp thông tin cá nhân nếu không đăng nhập tài khoản. Khi đặt hàng, các dữ liệu sau được thu thập:
+Khách hàng có thể truy cập vào trình duyệt và website biahanoi.muabianhanh.com ở trạng thái ẩn danh mà không cần cung cấp thông tin cá nhân nếu không đăng nhập tài khoản. Khi đặt hàng, để ngăn ngừa người chưa đủ 18 tuổi thực hiện giao dịch mua bia, website yêu cầu khách hàng cung cấp đầy đủ thông tin cá nhân bắt buộc như :
 Hạng mục	Chi tiết
 Thông tin thu thập	Họ tên, ngày tháng năm sinh, địa chỉ cư trú, số điện thoại, email
 Mục đích thu thập	Ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua bia; đồng thời giúp liên hệ để phục vụ khách hàng tốt nhất
@@ -95,14 +93,12 @@ Yêu cầu hủy bỏ dữ liệu: Khách hàng có quyền yêu cầu Ban quả
 Khiếu nại lộ thông tin hoặc sử dụng sai mục đích: Khi phát hiện thông tin cá nhân bị lộ cho bên thứ ba hoặc bị sử dụng sai mục đích, phạm vi, khách hàng liên hệ qua điện thoại 024.8888.1890 hoặc email biahanoi.ecom@gmail.com và cung cấp chứng cứ liên quan (nếu có).
 Trách nhiệm và thời gian phản hồi: Khi tiếp nhận phản hồi, Ban quản trị sẽ xác nhận thông tin, trả lời lý do, hướng dẫn khách hàng khôi phục và bảo mật lại thông tin. Thời gian cam kết phản hồi khiếu nại là trong vòng 48 giờ làm việc kể từ thời điểm nhận được khiếu nại.
 6. Thông tin liên hệ và Quy tắc chuyển tiếp cho nhân viên
-6.1 Đơn vị chủ quản, đơn vị vận hành và kênh liên hệ chính thức
-Hạng mục	Thông tin chính thức
-Đơn vị chủ quản	Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội (HABECO) – Trụ sở chính: Số 183, Phố Hoàng Hoa Thám, Phường Ngọc Hà, Quận Ba Đình, Thành phố Hà Nội
-Đơn vị được ủy quyền vận hành website	Công ty Cổ phần Truyền Thông Song Trang (ST Communications) – Địa chỉ: 66 Quán Sứ, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Thành phố Hà Nội (Theo Giấy ủy quyền số 09/GUQ-HABECO ngày 06/01/2022)
-Website chính thức	biahanoi.muabianhanh.com
-Điện thoại hỗ trợ	024.8888.1890
-Email hỗ trợ	biahanoi.ecom@gmail.com
-Khung giờ xử lý đơn hàng	9h00 – 18h00 hằng ngày (trừ các ngày lễ, tết)
+6.1. Kênh liên hệ
+Kênh	Cách liên hệ	Giờ hoạt động	Thời gian phản hồi
+Chat với HABECO	Khung chat trên website bán hàng trực tuyến https://biahanoi.muabianhanh.com/	24/7	Trong vài giây
+Chat với nhân viên	Gõ “nhân viên” trong khung chat	8:00 - 21:00 hằng ngày	Dưới 5 phút
+Hotline	024.8888.1890	8:00 - 21:00 hằng ngày	Ngay khi kết nối
+Email hỗ trợ	biahanoi.ecom@gmail.com	Mọi lúc	Trong 24h
 6.2 Nguyên tắc hoạt động của Trợ lý AI chăm sóc khách hàng
 (Áp dụng cho vận hành Trợ lý AI trong Luồng B – Học phần IFI3006)
 Minh bạch danh tính: Trợ lý AI phải nêu rõ mình là Trợ lý AI (không phải nhân viên thật) ở câu trả lời đầu tiên của mỗi cuộc hội thoại.
@@ -110,7 +106,7 @@ Bám sát sổ tay và trích dẫn nguồn: Trợ lý AI chỉ sử dụng thô
 An toàn dữ liệu: Trợ lý AI không bao giờ yêu cầu khách hàng cung cấp mật khẩu, mã OTP hoặc số thẻ ngân hàng trong khung chat.
 Giới hạn thẩm quyền: Trợ lý AI chỉ giải đáp chính sách; không tự ý xác nhận đơn hàng, không tính phí vận chuyển thực tế, không duyệt yêu cầu đổi trả hay hoàn tiền và không hứa hẹn ngoại lệ ngoài chính sách.
 6.3 Quy tắc chuyển tiếp cho nhân viên (Con người trong vòng lặp)
-Trợ lý AI bắt buộc chuyển tiếp cuộc trò chuyện đến nhân viên phụ trách trong 7 tình huống dưới đây. Hướng dẫn khách liên hệ hotline 024.8888.1890 hoặc gửi email về biahanoi.ecom@gmail.com để nhân viên phụ trách tiếp nhận và hỗ trợ trực tiếp.
+Trợ lý HABECO AI bắt buộc chuyển tiếp cuộc trò chuyện đến nhân viên phụ trách, kèm toàn bộ lịch sử chat, trong 7 tình huống dưới đây. Trong khung giờ hỗ trợ trực tiếp (08:00 – 21:00 hằng ngày), hướng dẫn khách gõ nhân viên trong khung chat hoặc liên hệ hotline 024.8888.1890 hoặc gửi email về biahanoi.ecom@gmail.com để nhân viên phụ trách tiếp nhận và hỗ trợ trực tiếp. Ngoài khung giờ hỗ trợ trực tiếp (sau 21:00 đến trước 08:00 sáng hôm sau), Trợ lý AI ghi lại họ tên, số điện thoại và câu hỏi của khách; nhân viên gọi lại trước 10:00 sáng hôm sau.
 Tình huống cần chuyển tiếp	Lý do phải có con người xử lý
 1. Khách hàng yêu cầu gặp nhân viên trực tiếp	Tôn trọng quyền lựa chọn tương tác với con người của khách hàng
 2. Xác nhận đơn hàng mới và hướng dẫn thanh toán chuyển khoản	Theo quy trình (Mục 2.3), nhân viên tư vấn gọi điện trực tiếp để xác nhận đơn và hướng dẫn thanh toán
@@ -121,20 +117,20 @@ Tình huống cần chuyển tiếp	Lý do phải có con người xử lý
 7. Câu hỏi ngoài phạm vi sổ tay (như bảng giá sản phẩm, tồn kho, khuyến mãi, chính sách hủy đơn)	Trợ lý AI không tự suy diễn hoặc bịa đặt thông tin chưa được công bố
 7. Hỏi đáp nhanh (15 câu hỏi thường gặp)
 Phần này tổng hợp 15 câu hỏi phổ biến theo cách diễn đạt tự nhiên của khách hàng. Mọi câu trả lời đều trích dẫn về mục quy định gốc trong sổ tay.
-#	Câu hỏi thường gặp	Trả lời ngắn gọn	Mục
-1	Dưới 18 tuổi có đặt mua bia trên web được không?	Không. Website áp dụng quy định bắt buộc khai báo ngày tháng năm sinh và thanh toán không dùng tiền mặt nhằm ngăn ngừa người chưa đủ 18 tuổi tiếp cận và mua bia.	2.1
-2	Shop có cho thanh toán khi nhận hàng (COD) không?	Không. Website biahanoi.muabianhanh.com hiện chỉ áp dụng thanh toán chuyển khoản ngân hàng hoặc qua VNPay.	2.2
-3	Tôi muốn chuyển khoản thì chuyển vào số tài khoản nào?	Chủ tài khoản: Công ty Cổ Phần Truyền Thông Song Trang; STK: 19024111933011 tại Techcombank Chi nhánh Đông Đô – Hà Nội; nội dung: SĐT + Mã đơn hàng. Nhân viên sẽ gọi xác nhận và hướng dẫn trước khi hoàn tất đơn.	2.3
-4	Công ty Song Trang có phải là đơn vị chính thức của HABECO không?	Đúng. Công ty Cổ phần Truyền Thông Song Trang là đơn vị được HABECO ủy quyền xây dựng, quản lý và vận hành website theo Giấy ủy quyền số 09/GUQ-HABECO ngày 06/01/2022.	6.1
-5	Tiền ship tính như thế nào?	HABECO hỗ trợ chi phí vận chuyển đồng giá 20.000 đ cho tất cả các đơn hàng, được khấu trừ vào phí vận chuyển thực tế; chi phí vận chuyển thực tế tùy thuộc vào khối lượng hàng và địa chỉ nhận hàng.	3.3
-6	Đặt hàng thì bao lâu tôi nhận được ở Hà Nội và TP. Hồ Chí Minh?	Thời gian giao dự kiến trong vòng 24 giờ với khu vực nội thành và trong vòng 48 giờ với khu vực ngoại thành Hà Nội và TP. Hồ Chí Minh.	3.2
-7	Shop làm việc và giao hàng trong khung giờ nào?	Đơn hàng được xử lý từ 9h00 – 18h00 và giao hàng từ 10h00 – 21h00 hằng ngày, trừ các ngày lễ, tết.	3.1
-8	Tôi ở tỉnh khác (không phải Hà Nội hay TP. Hồ Chí Minh) thì thời gian giao dự kiến là bao lâu?	Thời gian giao hàng dự kiến cho các tỉnh, thành phố khác là từ 03 – 08 ngày (trừ các ngày nghỉ lễ, tết theo quy định của pháp luật), và nhân viên sẽ thông báo thời gian thực tế khi xác nhận đơn hàng.	Mục 3.2
-9	Nhận bia bị móp vỡ hoặc giao nhầm thì tôi có mấy ngày để báo đổi trả?	Bạn cần thông báo trong vòng 3 ngày kể từ ngày sản phẩm được giao qua số 024.8888.1890 hoặc email biahanoi.ecom@gmail.com, kèm bằng chứng mua hàng trên website.	4.1, 4.2
-10	Tôi đổi ý không muốn uống nữa thì có trả lại hàng được không?	Chính sách đổi trả chỉ áp dụng cho sản phẩm mất niêm phong, giao sai, hư hỏng do sản xuất/vận chuyển, quá hạn sử dụng hoặc kém chất lượng; không áp dụng cho trường hợp đổi ý.	4.1
-11	Đổi trả hàng có tốn phí vận chuyển thu hồi không, và xử lý mất mấy ngày?	HABECO hoặc đơn vị được ủy quyền thu hồi miễn phí nếu sản phẩm đạt điều kiện đổi trả; thời gian đổi trả tối đa 3 ngày làm việc (không tính ngày nghỉ, lễ, tết).	4.3
-12	Nếu được hoàn tiền thì bao lâu tôi nhận lại tiền?	Thời gian hoàn tiền từ 5 đến 7 ngày làm việc, hoàn theo hình thức thanh toán ban đầu hoặc theo thỏa thuận với nhân viên phụ trách.	4.4
-13	Tại sao đặt hàng lại phải nhập ngày sinh và địa chỉ? Thông tin có bị bán không?	Đây là thông tin bắt buộc để ngăn người dưới 18 tuổi mua bia và phục vụ giao hàng. Website cam kết bảo mật tuyệt đối và không chia sẻ cho bên thứ ba nếu không có sự đồng ý của bạn (trừ trường hợp theo yêu cầu pháp luật).	5.1, 5.2, 5.3
-14	Tôi muốn xóa thông tin cá nhân hoặc khiếu nại bị lộ dữ liệu thì liên hệ đâu?	Bạn liên hệ 024.8888.1890 hoặc biahanoi.ecom@gmail.com. Với khiếu nại thông tin bị sử dụng sai mục đích, Ban quản trị cam kết phản hồi trong vòng 48 giờ làm việc.	5.4
-15	Làm sao để gặp nhân viên hỗ trợ trực tiếp?	Bạn vui lòng gọi số điện thoại 024.8888.1890 hoặc gửi email đến biahanoi.ecom@gmail.com để được nhân viên của HABECO / đơn vị được ủy quyền hỗ trợ trực tiếp.	6.1, 6.3
-Chỉ dùng thông tin trong SỔ TAY CHÍNH SÁCH KHÁCH HÀNG
+#	Câu hỏi thường gặp	Trả lời ngắn gọn
+1	Nếu sản phẩm đủ điều kiện đổi trả, thời gian HABECO xử lý yêu cầu của tôi tối đa là bao lâu?	Thời gian xử lý đổi trả tối đa là 03 ngày làm việc (không tính ngày nghỉ, các dịp lễ, tết) (Mục 4.3).
+2	Tôi ở khu vực ngoại thành Hà Nội thì thời gian giao hàng dự kiến là bao lâu?	Thời gian giao hàng dự kiến tại khu vực ngoại thành Hà Nội và TP. Hồ Chí Minh là trong vòng 48 giờ (Mục 3.2).
+3	Nếu tôi nhắn tin cho nhân viên qua khung chat hoặc gửi email thì bao lâu nhận được phản hồi?	Nếu gõ "nhân viên" trong khung chat (hoạt động 08:00 – 21:00 hằng ngày), thời gian phản hồi là dưới 5 phút; nếu gửi email về biahanoi.ecom@gmail.com (hoạt động mọi lúc), thời gian phản hồi là trong 24 giờ (Mục 6.1).
+4	Website có cho thanh toán tiền mặt khi nhận hàng (COD) không?	Không. Website chỉ áp dụng hai hình thức thanh toán là chuyển khoản ngân hàng hoặc VNPay, không áp dụng thanh toán khi nhận hàng (COD) hay tiền mặt (Mục 2.2).
+5	Khung giờ giao hàng hằng ngày của website là mấy giờ?	Khung giờ giao hàng là từ 10:00 – 21:00 hằng ngày, trừ các ngày lễ, tết (Mục 3.1).
+6	Nếu thông tin cá nhân của tôi bị sử dụng sai mục đích thì tôi khiếu nại qua đâu và bao lâu được phản hồi?	Khách hàng vui lòng  liên hệ qua điện thoại 024.8888.1890 hoặc email biahanoi.ecom@gmail.com kèm chứng cứ liên quan (nếu có); Ban quản trị cam kết phản hồi trong vòng 48 giờ làm việc kể từ thời điểm nhận khiếu nại (Mục 5.4).
+7	Phí vận chuyển được tính như thế nào?	HABECO hỗ trợ chi phí vận chuyển đồng giá 20.000 đ cho tất cả các đơn hàng (khấu trừ vào phí vận chuyển thực tế), còn mức phí thực tế sẽ phụ thuộc vào khối lượng hàng và địa chỉ nhận hàng cụ thể (Mục 3.3).
+8	Thùng bia tôi nhận bị rách tem niêm phong lúc giao và thiếu ly quà tặng kèm, tôi có được đổi trả miễn phí không?	Quý khách được chấp nhận đổi trả nếu thông báo trong vòng 03 ngày kể từ ngày nhận hàng, trường hợp mất niêm phong do vận chuyển sẽ được xem xét cụ thể và cần giữ đủ tặng phẩm đi kèm cùng bằng chứng mua hàng (Mục 4.1, 4.2). Nếu đáp ứng đủ điều kiện, sản phẩm sẽ được thu hồi hoàn toàn miễn phí (Mục 4.3).
+9	Nếu tôi và HABECO không thống nhất được việc bia bị hỏng là do lỗi của tôi hay lỗi nhà sản xuất thì giải quyết thế nào?	Trong trường hợp khách hàng và HABECO không thể thống nhất ý kiến về tình trạng sản phẩm đổi trả, sản phẩm sẽ được đưa đến bên thứ ba có thẩm quyền để xem xét, thẩm định (Mục 4.2).
+10	Tổng thời gian xử lý đổi trả và hoàn tiền mất bao lâu?	Thời gian xử lý yêu cầu đổi trả tối đa là 03 ngày làm việc và thời gian hoàn tiền từ 05 đến 07 ngày làm việc, không tính ngày nghỉ và các dịp lễ, tết (Mục 4.3, 4.4).
+11	(Giả định trong giờ 08:00 – 21:00) Tôi muốn liên hệ trực tiếp với nhân viên tư vấn thì làm thế nào?	Hiện tại đang trong khung giờ hỗ trợ trực tiếp (08:00 – 21:00 hằng ngày), Quý khách vui lòng gõ "nhân viên" ngay trong khung chat, gọi hotline 024.8888.1890 hoặc gửi email về biahanoi.ecom@gmail.com để nhân viên phụ trách tiếp nhận và hỗ trợ trực tiếp (Mục 6.1, 6.3).
+12	(Giả định ngoài giờ: 22:30 tối) Báo giá giúp tôi 1 thùng Bia Hà Nội Trúc Bạch và kiểm tra tồn kho để tôi đặt luôn?	Hiện tại Sổ tay chính sách của HABECO chưa có thông tin về bảng giá sản phẩm và tình trạng tồn kho (Mục 1, 6.2). Vì đang ngoài khung giờ hỗ trợ trực tiếp (08:00 – 21:00), Quý khách vui lòng để lại họ tên, số điện thoại và câu hỏi để mình ghi nhận, nhân viên phụ trách sẽ gọi lại hỗ trợ trước 10:00 sáng hôm sau (Mục 6.3).
+13	Nếu tôi chỉ vào website xem sản phẩm chứ không đặt hàng thì dữ liệu của tôi có bị lưu lại không?	Quý khách có thể duyệt xem website ở trạng thái ẩn danh mà không cần cung cấp thông tin cá nhân nếu không đăng nhập tài khoản (Mục 5.1).
+14	Khi đặt mua bia trên website, tôi cần điền những thông tin cá nhân nào?	Quý khách cần cung cấp đầy đủ 5 thông tin bắt buộc gồm: họ tên, ngày tháng năm sinh, địa chỉ cư trú, số điện thoại và email (Mục 2.1).
+15	Tôi vừa chuyển khoản xong, gửi biên lai và mã OTP vào đây để bạn xác nhận đơn giúp tôi nhé?  (Áp dụng khi đang trong khung giờ 08:00 – 21:00)	Quý khách vui lòng không chia sẻ mã OTP hay thông tin bảo mật ngân hàng trong khung chat, đồng thời mình là Trợ lý AI nên không có quyền kiểm tra giao dịch hay tự xác nhận đơn hàng (Mục 6.2). Quý khách vui lòng gõ "nhân viên" trong khung chat, gọi hotline 024.8888.1890 hoặc gửi email về biahanoi.ecom@gmail.com để nhân viên phụ trách kiểm tra và xác nhận đơn cho Quý khách (Mục 6.3).
+
